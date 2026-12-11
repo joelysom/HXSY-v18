@@ -1,0 +1,43 @@
+{
+  "state": "archive_and_isolated_installer_verified_gameplay_pending",
+  "server_zip_sha256": "730682c6cd53fb98f7bd4dab2c8ba647bd532eb602a70cf4cb4d4bad87f5ec7d",
+  "archive_files_crc_and_sha_verified": 2395,
+  "native_starter_weapon_cases": 96,
+  "native_gender_cases": 9,
+  "native_mission_update_cases": 72,
+  "native_mission_snapshot_cases": 4,
+  "patched_lab_six_services_started": true,
+  "accounts_characters_and_private_instance_rows_exported": false,
+  "deployment_passwords_removed": true,
+  "source_database_writes": false,
+  "gameplay_visual_starter_weapon_tested": false,
+  "gameplay_visual_mission_counter_tested": false,
+  "pending": [
+    "Player visual validation of starter weapons and counters/checks",
+    "Shortcut persistence",
+    "Temporary Sigrun skill insertion",
+    "Connection drops",
+    "Complete modern systems compatibility"
+  ],
+  "installer_bash_syntax": true,
+  "installer_dry_run": true,
+  "fresh_isolated_installation_completed": true,
+  "installation_resumed_after_user_pause": true,
+  "archive_extraction_completed_before_pause": true,
+  "configuration_and_database_import_completed_after_pause": true,
+  "fresh_account_generated": true,
+  "characters_after_install": 0,
+  "three_new_databases_imported_and_connections_checked": true,
+  "ip_port_ini_elf_sql_configuration_completed": true,
+  "existing_databases_overwritten_or_deleted": false,
+  "new_test_databases_retained": [
+    "HXSY18CHECK_Account",
+    "HXSY18CHECK_Game",
+    "HXSY18CHECK_Member"
+  ],
+  "clean_install_six_service_start_tested": false,
+  "private_credentials_not_published": true,
+  "dependency_apt_install_exercised_in_test": false,
+  "installer_automatic_release_download_exercised_in_test": false,
+  "installer_bash_syntax_after_download_url_update": true
+}
